@@ -1,0 +1,19 @@
+name: Melhoria
+description: Sugestão de nova funcionalidade ou ajuste.
+labels: ["melhoria"]
+body:
+  - type: textarea
+    id: necessidade
+    attributes:
+      label: Necessidade
+      description: Qual problema ou oportunidade esta melhoria resolve.
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: Como você imagina a solução.
+  - type: markdown
+    attributes:
+      value: "Não cole senhas, tokens ou dados pessoais nesta issue."
