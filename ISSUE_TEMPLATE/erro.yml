@@ -1,0 +1,30 @@
+name: Erro
+description: Algo não funciona como deveria.
+labels: ["erro"]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu
+      description: Descreva o erro e o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduzir
+    attributes:
+      label: Como reproduzir
+      description: Passos para chegar ao erro.
+      placeholder: |
+        1. Rodar ...
+        2. Com o arquivo ...
+        3. Aparece ...
+    validations:
+      required: true
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: Sistema operacional, versão do software, máquina (por exemplo, HPC ou estação de trabalho).
+  - type: markdown
+    attributes:
+      value: "Não cole senhas, tokens ou dados pessoais nesta issue."
