@@ -30,7 +30,7 @@ Use seu nome e seu e-mail institucional (ou o e-mail *noreply* do GitHub) na con
 
 ```bash
 git config --global user.name "Seu Nome"
-git config --global user.email "seu.email@itv.org"
+git config --global user.email "seu.email@pq.itv.org"
 ```
 
 ## Dúvidas
