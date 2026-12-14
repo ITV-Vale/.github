@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Central de Solicitações
+    url: https://ticket.itv.org/
+    about: Pedidos de acesso, criação de repositório e dúvidas gerais.
+  - name: Vulnerabilidade de segurança
+    url: https://github.com/ITV-Vale/.github/blob/main/SECURITY.md
+    about: Não abra issue pública. Veja como reportar com segurança.
