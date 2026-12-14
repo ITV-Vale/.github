@@ -11,6 +11,10 @@ Aqui ficam os códigos e sistemas desenvolvidos pelas áreas de pesquisa, ensino
 
 Site institucional: [itv.org](https://www.itv.org)
 
+## Como usar
+
+Antes de pedir acesso ou um repositório, leia o [guia de uso da organização](https://github.com/ITV-Vale/.github/blob/main/GUIA.md).
+
 ## Contato
 
 - Dúvidas, acessos e solicitações: [Central de Solicitações](https://ticket.itv.org/) ou ticket@pq.itv.org
