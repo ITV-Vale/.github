@@ -10,17 +10,19 @@ Estas regras valem para todos os repositórios da organização ITV-Vale. Um rep
 
 ## Fluxo de trabalho
 
-1. Crie uma branch a partir da `main` com um nome curto que explique a mudança, por exemplo `corrige-leitura-csv` ou `adiciona-relatorio-mensal`.
+Todos os repositórios seguem o padrão de branches e tags do [VERSIONAMENTO.md](https://github.com/ITV-Vale/.github/blob/main/VERSIONAMENTO.md).
+
+1. Crie uma branch a partir da `develop` com um nome curto que explique a mudança, por exemplo `feature/adiciona-relatorio-mensal` ou `hotfix/corrige-leitura-csv` (hotfix sai da `main`).
 2. Faça commits pequenos, com mensagens que digam o que mudou e por quê.
-3. Abra um pull request para a `main` e preencha o modelo.
+3. Abra um pull request para a `develop` (ou para a `main`, no caso de hotfix) e preencha o modelo.
 4. Peça a revisão de alguém da equipe dona do repositório.
 5. Depois da aprovação, faça o merge e apague a branch.
 
-A `main` só recebe alterações por pull request. Não faça push direto nela.
+`main` e `develop` só recebem alterações por pull request. Não faça push direto nelas.
 
 ## Segredos e dados sensíveis
 
-- Nunca coloque senhas, chaves de API, tokens ou strings de conexão no código, nem em arquivos de configuração versionados. Use variáveis de ambiente ou os *secrets* do GitHub Actions, e deixe no repositório só um arquivo de exemplo sem valores (por exemplo, `.env.example`).
+- Nunca coloque senhas, chaves de API, tokens ou strings de conexão no código nem em arquivos do repositório. O valor fica fora do código: em variáveis de ambiente na máquina onde o sistema roda ou, se uma automação do GitHub Actions precisar dele, nos *secrets* do repositório, que o GitHub guarda criptografados. No repositório fica só um arquivo de exemplo sem valores (`.env.example`).
 - Não versione dados pessoais nem dados de pesquisa com restrição de uso.
 - Se um segredo for enviado por engano, avise a TI na hora pelo ticket@pq.itv.org. Apagar o arquivo não basta: o segredo precisa ser revogado.
 
